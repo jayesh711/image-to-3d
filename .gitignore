@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+env/
+.venv/
+venv/
+
+# IDE/editor
+.vscode/
+.idea/
+*.code-workspace
+
+# Data / models / logs
+checkpoints/
+weights/
+models/
+logs/
+*.pt
+*.pth
+*.onnx
+*.ckpt
+
+# OS files
+.DS_Store
+Thumbs.db
+
